@@ -1,3 +1,3 @@
-Welcome to the BusinessMonefy wiki!
-BusinessMonefy is Android application where you can add profit or loss transactions.It stores them in database in order to have the opportunity to check these values in the future.What is more, it makes line chart graphic with these values, where you can see the progress of your company or organisation.
-In order to run it, you have to clone this project and import it to Android Studio.Connect your Android smartphone or run the emulator, and then run it.Android Studio will automatically build the project and will execute it on your phone/emulator.
+# Welcome to the **BusinessMonefy** wiki!
+    **BusinessMonefy** is Android application where you can add profit or loss transactions.It stores them in database in order to have the opportunity to check these values in the future.What is more, it makes line chart graphic with these values, where you can see the progress of your company or organisation.
+    In order to run it, you have to clone this project and import it to Android Studio.Connect your Android smartphone or run the emulator, and then run it.Android Studio will automatically build the project and will execute it on your phone/emulator.
