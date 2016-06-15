@@ -10,7 +10,7 @@ _MainActivity_
 
 * NavigationDrawer, where you have different options, such as upload to Dropbox, save file in CSV or Excel, delete all records and exit
 
-<img src="https://github.com/valentinstoqnov/BusinessMonefy/blob/master/WikiImgs/QuickMemo%2B_2016-06-15-10-09-47.png" width="300" height="500">
+* <img src="https://github.com/valentinstoqnov/BusinessMonefy/blob/master/WikiImgs/QuickMemo%2B_2016-06-15-10-09-47.png" width="300" height="500">
 
 
 _TransactionActivity(When it is about loss)_
